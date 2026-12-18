@@ -34,7 +34,7 @@ function ApplicationProcess() {
                                     <div className="px-6 py-4 ltr:text-left rtl:text-right rounded-md w-full transition-all duration-500 ease-in-out hover:bg-gray-100 hover:dark:bg-green-900 cursor-pointer">
                                         <span className="block text-green-600">Step 2</span>
                                         <span className="text-xl mt-2 block font-bold">Submit Your Application</span>
-                                        <span className="block mt-2">Tell us about yourself and why you're interested in joining Electrium! Applications open soon.</span>
+                                        <span className="block mt-2">Tell us about yourself and why you're interested in joining Electrium! Applications are now open!</span>
                                     </div>
                                 </li>
                                 <li role="presentation">
